@@ -1,0 +1,15 @@
+# 训练对比目录的忽略清单
+# 训练环境与可重新下载的大文件不进版本库/备份
+.venv/
+tmp/
+wheels/
+__pycache__/
+*.pyc
+
+# 数据集可随时用 prepare_dataset.py 重新生成（原始数据在 工作区/数据集/DeepPCB原始）
+yolo/images/
+yolo/labels/
+
+# 训练产物：best.pt 与曲线图建议保留（论文插图），但大体积的 batch 预览图可删
+runs/**/train_batch*.jpg
+runs/**/val_batch*_labels.jpg

@@ -1,0 +1,21 @@
+# ---- Python 运行环境与缓存 ----
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# ---- 程序输出（结果图 / 缺陷清单 / 报告 / 截图 / 临时文件，全部不进版本库）----
+data/
+data_deeppcb/
+data_stress/
+
+# ---- 运行日志 ----
+gui_error.log
+*.log
+
+# ---- 编辑器 / 系统杂项 ----
+.DS_Store
+Thumbs.db
+*.swp

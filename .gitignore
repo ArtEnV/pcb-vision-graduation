@@ -1,0 +1,13 @@
+/数据集/
+/训练对比/weights/
+/训练对比/runs/
+/训练对比/logs/
+/训练对比/results/
+/训练对比/baseline_diff/
+/训练对比/ultralytics_cfg/
+/训练对比/yolo/
+.env
+.env.*
+*.key
+*.pem
+*.pt
